@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <IsPackable>false</IsPackable>
+    <Description>Runs the EWS stub and the Graph stub side by side for out-of-process clients (the Node parity suite).</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\EwsGraph.Mailbox\EwsGraph.Mailbox.csproj" />
+    <ProjectReference Include="..\..\src\EwsGraph.Stubs.Ews\EwsGraph.Stubs.Ews.csproj" />
+    <ProjectReference Include="..\..\src\EwsGraph.Stubs.Graph\EwsGraph.Stubs.Graph.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>ews-doctor</ToolCommandName>
+    <PackageId>EwsGraph.Doctor</PackageId>
+    <Version>0.1.0-alpha</Version>
+    <Description>Finds EWS Managed API call sites in C# code (semantic, via Roslyn), maps each to Microsoft Graph and reports how many the EwsGraph.Compat shim covers.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.CodeAnalysis.CSharp" Version="4.14.0" />
+    <!-- metadata only: Roslyn binds call sites against the real EWS assembly; doctor code never uses its types -->
+    <PackageReference Include="Microsoft.Exchange.WebServices" Version="2.2.0" ExcludeAssets="compile" GeneratePathProperty="true" />
+    <ProjectReference Include="..\EwsGraph.Compat\EwsGraph.Compat.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="$(PkgMicrosoft_Exchange_WebServices)\lib\40\Microsoft.Exchange.WebServices.dll" Link="ews\Microsoft.Exchange.WebServices.dll" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <IsPackable>false</IsPackable>
+    <Description>Parity candidate: the same call-site programs compiled against EwsGraph.Compat (Microsoft Graph).</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\EwsGraph.Compat\EwsGraph.Compat.csproj" />
+    <Compile Include="..\Parity.Scenarios\*.cs" Link="Scenarios\%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>

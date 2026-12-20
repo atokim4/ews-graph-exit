@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.12.0" />
+    <PackageReference Include="xunit" Version="2.9.2" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\EwsGraph.Mailbox\EwsGraph.Mailbox.csproj" />
+    <ProjectReference Include="..\..\src\EwsGraph.Stubs.Ews\EwsGraph.Stubs.Ews.csproj" />
+    <ProjectReference Include="..\..\src\EwsGraph.Stubs.Graph\EwsGraph.Stubs.Graph.csproj" />
+    <ProjectReference Include="..\Parity.Baseline\Parity.Baseline.csproj" />
+    <ProjectReference Include="..\Parity.Shim\Parity.Shim.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+</Project>

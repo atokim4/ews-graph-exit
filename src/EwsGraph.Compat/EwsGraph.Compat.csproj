@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <PackageId>EwsGraph.Compat</PackageId>
+    <Version>0.1.0-alpha</Version>
+    <Description>Source-compatible subset of the EWS Managed API (Microsoft.Exchange.WebServices.Data) that runs on Microsoft Graph. Keeps your FindItems/Bind/Send/SyncFolderItems call sites; refuses what Graph cannot do faithfully.</Description>
+    <PackageTags>ews;exchange;microsoft-graph;migration;outlook;office365</PackageTags>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Graph" Version="6.12.0" />
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" Condition="Exists('..\..\README.md')" />
+    <InternalsVisibleTo Include="EwsGraph.Compat.Tests" />
+  </ItemGroup>
+</Project>

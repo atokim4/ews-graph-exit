@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <IsPackable>false</IsPackable>
+    <Description>Microsoft Graph v1.0 mail/calendar stub (subset, shapes from the Graph reference) over the shared in-memory mailbox.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <ProjectReference Include="..\EwsGraph.Mailbox\EwsGraph.Mailbox.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,47 @@
+{
+  "name": "ews-graph-transport",
+  "version": "0.1.0",
+  "description": "Run ews-javascript-api call sites on Microsoft Graph: a translating XHR transport (SOAP in, Graph REST out). Tested against local stubs only.",
+  "license": "MIT",
+  "author": "Sunnatulla E.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/atokim4/ews-graph-exit.git",
+    "directory": "node/ews-graph-transport"
+  },
+  "keywords": [
+    "ews",
+    "exchange",
+    "ews-javascript-api",
+    "microsoft-graph",
+    "outlook",
+    "migration"
+  ],
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "bin"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@xmldom/xmldom": "0.8.15"
+  },
+  "peerDependencies": {
+    "ews-javascript-api": ">=0.13.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "ews-javascript-api": "0.15.3",
+    "typescript": "5.9.3"
+  },
+  "bin": {
+    "ews-graph-audit": "bin/ews-graph-audit.js"
+  }
+}

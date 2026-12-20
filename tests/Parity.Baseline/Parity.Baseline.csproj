@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <IsPackable>false</IsPackable>
+    <Description>Parity baseline: the shared call-site programs compiled against the real EWS Managed API 2.2.0.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Exchange.WebServices" Version="2.2.0" />
+    <Compile Include="..\Parity.Scenarios\*.cs" Link="Scenarios\%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>

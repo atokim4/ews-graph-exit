@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <IsPackable>false</IsPackable>
+    <Description>EWS SOAP stub (subset of Exchange Web Services, shapes from Microsoft's EWS reference) over the shared in-memory mailbox.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <ProjectReference Include="..\EwsGraph.Mailbox\EwsGraph.Mailbox.csproj" />
+  </ItemGroup>
+</Project>
