@@ -1,0 +1,1520 @@
+{
+ "what": "Held-out split of a census of public GitHub repos pushed in 2026 that call EWS. Labels were frozen before measurement; this split was measured once.",
+ "treatment_repos": 82,
+ "auth": {
+  "legacy-only": 39,
+  "oauth": 27,
+  "none": 16
+ },
+ "auth_by_flavor": {
+  "csharp/managed-api": {
+   "legacy-only": 15,
+   "oauth": 8
+  },
+  "csharp/raw-soap": {
+   "oauth": 3,
+   "legacy-only": 1
+  },
+  "node/raw-soap": {
+   "oauth": 12,
+   "none": 8,
+   "legacy-only": 12
+  },
+  "node/ews-javascript-api": {
+   "oauth": 2,
+   "legacy-only": 9
+  },
+  "php/php-ews": {
+   "none": 8,
+   "legacy-only": 1,
+   "oauth": 1
+  },
+  "php/raw-soap": {
+   "legacy-only": 1,
+   "oauth": 1
+  }
+ },
+ "targets_exo_label": {
+  "unknown": 48,
+  "yes": 21,
+  "no": 13
+ },
+ "exo_yes_and_oauth": 15,
+ "exo_yes_legacy_only": 5,
+ "control": {
+  "repos": 16,
+  "false_positives": 0
+ },
+ "csharp_managed_api": {
+  "repos": 23,
+  "with_sites": 22,
+  "median_coverage": 84.25,
+  "full_100": 5,
+  "ge_80": 12,
+  "op_repos": [
+   [
+    "FindItem",
+    13
+   ],
+   [
+    "GetItem",
+    12
+   ],
+   [
+    "GetFolder",
+    9
+   ],
+   [
+    "FindFolder",
+    9
+   ],
+   [
+    "CreateAttachment",
+    7
+   ],
+   [
+    "Autodiscover",
+    7
+   ],
+   [
+    "CreateFolder",
+    5
+   ],
+   [
+    "CreateItem/UpdateItem(calendar)",
+    5
+   ],
+   [
+    "SendItem",
+    5
+   ],
+   [
+    "CreateItem(SendAndSaveCopy)",
+    5
+   ],
+   [
+    "ExtendedProperty",
+    4
+   ],
+   [
+    "GetItem(calendar)",
+    4
+   ],
+   [
+    "ResolveNames",
+    4
+   ],
+   [
+    "FindItem(CalendarView)",
+    4
+   ],
+   [
+    "GetItem(batch)",
+    4
+   ],
+   [
+    "GetAttachment",
+    4
+   ],
+   [
+    "UpdateItem",
+    3
+   ],
+   [
+    "GetUserAvailability",
+    3
+   ],
+   [
+    "GetUserOofSettings",
+    3
+   ],
+   [
+    "SetUserOofSettings",
+    3
+   ],
+   [
+    "Tasks",
+    3
+   ],
+   [
+    "Contacts",
+    2
+   ],
+   [
+    "CreateItem(Reply)",
+    2
+   ],
+   [
+    "ExpandDL",
+    2
+   ],
+   [
+    "GetInboxRules",
+    2
+   ],
+   [
+    "ConvertId",
+    2
+   ],
+   [
+    "DeleteItem",
+    2
+   ],
+   [
+    "GetStreamingEvents",
+    2
+   ],
+   [
+    "MoveItem",
+    2
+   ],
+   [
+    "CreateItem(Forward)",
+    1
+   ],
+   [
+    "GetRoomLists",
+    1
+   ],
+   [
+    "GetFolder(calendar)",
+    1
+   ],
+   [
+    "SyncFolderItems",
+    1
+   ],
+   [
+    "Subscribe(Push)",
+    1
+   ],
+   [
+    "DeleteFolder",
+    1
+   ],
+   [
+    "Subscribe(Streaming)",
+    1
+   ]
+  ],
+  "top_gaps_repos": [
+   [
+    "Folder.Save",
+    7
+   ],
+   [
+    "SendCancellationsMode.SendToNone",
+    6
+   ],
+   [
+    "ItemSchema.MimeContent",
+    6
+   ],
+   [
+    "ServiceResult.Success",
+    6
+   ],
+   [
+    "ExchangeService.ResolveName",
+    6
+   ],
+   [
+    "ExtendedPropertyDefinition..ctor",
+    6
+   ],
+   [
+    "ExchangeService.DeleteItems",
+    5
+   ],
+   [
+    "Appointment.RequiredAttendees",
+    5
+   ],
+   [
+    "ExchangeService.FindItems",
+    5
+   ],
+   [
+    "Appointment..ctor",
+    5
+   ],
+   [
+    "Appointment.Save",
+    5
+   ],
+   [
+    "Folder..ctor",
+    5
+   ],
+   [
+    "Item.MimeContent",
+    4
+   ],
+   [
+    "LegacyFreeBusyStatus.Busy",
+    4
+   ],
+   [
+    "ExchangeService.BindToItems",
+    4
+   ]
+  ],
+  "rows": [
+   {
+    "repo": "achi777/posta",
+    "sha": "5a77353",
+    "sites": 1175,
+    "coverage": 49.6,
+    "auth": "legacy-only",
+    "exo": "unknown",
+    "ops": [
+     "Autodiscover",
+     "Contacts",
+     "CreateAttachment",
+     "CreateFolder",
+     "CreateItem(Forward)",
+     "CreateItem(Reply)",
+     "CreateItem/UpdateItem(calendar)",
+     "ExpandDL",
+     "ExtendedProperty",
+     "FindFolder",
+     "FindItem",
+     "FindItem(CalendarView)",
+     "GetFolder",
+     "GetInboxRules",
+     "GetItem",
+     "GetItem(batch)",
+     "GetItem(calendar)",
+     "GetUserAvailability",
+     "GetUserOofSettings",
+     "ResolveNames",
+     "SetUserOofSettings",
+     "Tasks",
+     "UpdateItem"
+    ]
+   },
+   {
+    "repo": "AMEO-USA/AMEO-LotusNotes-Tool",
+    "sha": "275c43f",
+    "sites": 130,
+    "coverage": 76.1,
+    "auth": "oauth",
+    "exo": "yes",
+    "ops": [
+     "CreateFolder",
+     "ExtendedProperty",
+     "FindFolder",
+     "FindItem",
+     "GetFolder"
+    ]
+   },
+   {
+    "repo": "avmesquita/avmFusion",
+    "sha": "4de9145",
+    "sites": 248,
+    "coverage": 26.5,
+    "auth": "legacy-only",
+    "exo": "yes",
+    "ops": [
+     "Autodiscover",
+     "ConvertId",
+     "CreateItem/UpdateItem(calendar)",
+     "DeleteItem",
+     "GetItem",
+     "GetItem(calendar)",
+     "GetRoomLists",
+     "GetUserAvailability",
+     "SendItem"
+    ]
+   },
+   {
+    "repo": "bkaankose/Wino-Mail",
+    "sha": "5809a0c",
+    "sites": 1099,
+    "coverage": 50.7,
+    "auth": "oauth",
+    "exo": "unknown",
+    "ops": [
+     "Contacts",
+     "CreateAttachment",
+     "CreateFolder",
+     "CreateItem(SendAndSaveCopy)",
+     "CreateItem/UpdateItem(calendar)",
+     "ExtendedProperty",
+     "FindFolder",
+     "FindItem",
+     "GetAttachment",
+     "GetFolder",
+     "GetFolder(calendar)",
+     "GetInboxRules",
+     "GetItem",
+     "GetItem(batch)",
+     "GetItem(calendar)",
+     "GetStreamingEvents",
+     "GetUserOofSettings",
+     "ResolveNames",
+     "SetUserOofSettings",
+     "SyncFolderItems",
+     "Tasks",
+     "UpdateItem"
+    ]
+   },
+   {
+    "repo": "dvorizing/EWS",
+    "sha": "108f9e1",
+    "sites": 19,
+    "coverage": 100,
+    "auth": "oauth",
+    "exo": "yes",
+    "ops": [
+     "FindItem",
+     "GetItem"
+    ]
+   },
+   {
+    "repo": "issinoho/owatray",
+    "sha": "4d18a21",
+    "sites": 101,
+    "coverage": 91.6,
+    "auth": "legacy-only",
+    "exo": "unknown",
+    "ops": [
+     "Autodiscover",
+     "FindItem",
+     "FindItem(CalendarView)",
+     "GetFolder",
+     "GetItem",
+     "SendItem"
+    ]
+   },
+   {
+    "repo": "jakewatkins/emailAgent",
+    "sha": "6217716",
+    "sites": 111,
+    "coverage": 92.2,
+    "auth": "oauth",
+    "exo": "unknown",
+    "ops": [
+     "FindFolder",
+     "FindItem",
+     "GetItem"
+    ]
+   },
+   {
+    "repo": "Kevinwuu/EWS-MailSender",
+    "sha": "05fdcae",
+    "sites": 18,
+    "coverage": 100,
+    "auth": "legacy-only",
+    "exo": "no",
+    "ops": [
+     "CreateAttachment",
+     "CreateItem(SendAndSaveCopy)"
+    ]
+   },
+   {
+    "repo": "lukencode/FluentEmail",
+    "sha": "e1379c4",
+    "sites": 24,
+    "coverage": 100,
+    "auth": "legacy-only",
+    "exo": "unknown",
+    "ops": [
+     "CreateAttachment",
+     "CreateItem(SendAndSaveCopy)"
+    ]
+   },
+   {
+    "repo": "microsoft/mail2bug",
+    "sha": "4fa5138",
+    "sites": 112,
+    "coverage": 74.5,
+    "auth": "oauth",
+    "exo": "unknown",
+    "ops": [
+     "Autodiscover",
+     "CreateItem(Reply)",
+     "DeleteItem",
+     "ExtendedProperty",
+     "FindFolder",
+     "FindItem",
+     "GetAttachment",
+     "GetFolder",
+     "GetItem",
+     "MoveItem"
+    ]
+   },
+   {
+    "repo": "mohamedibrahim4/Microsoft-Exchange-Server",
+    "sha": "88605cb",
+    "sites": 45,
+    "coverage": 84.8,
+    "auth": "legacy-only",
+    "exo": "unknown",
+    "ops": [
+     "CreateAttachment",
+     "CreateItem(SendAndSaveCopy)",
+     "CreateItem/UpdateItem(calendar)"
+    ]
+   },
+   {
+    "repo": "nosratifarhad/EmailAI",
+    "sha": "84fa562",
+    "sites": 225,
+    "coverage": 76.1,
+    "auth": "legacy-only",
+    "exo": "no",
+    "ops": [
+     "FindFolder",
+     "FindItem",
+     "GetFolder",
+     "GetItem",
+     "ResolveNames"
+    ]
+   },
+   {
+    "repo": "paket17/MailNotify",
+    "sha": "1544fc0",
+    "sites": 17,
+    "coverage": 75,
+    "auth": "legacy-only",
+    "exo": "unknown",
+    "ops": [
+     "FindItem(CalendarView)"
+    ]
+   },
+   {
+    "repo": "pedrood/Mailitzr2",
+    "sha": "e9da3b9",
+    "sites": 14,
+    "coverage": 100,
+    "auth": "legacy-only",
+    "exo": "unknown",
+    "ops": [
+     "Autodiscover",
+     "SendItem"
+    ]
+   },
+   {
+    "repo": "RafaPach/Ews",
+    "sha": "737f10b",
+    "sites": 18,
+    "coverage": 100,
+    "auth": "oauth",
+    "exo": "yes",
+    "ops": [
+     "CreateItem(SendAndSaveCopy)"
+    ]
+   },
+   {
+    "repo": "raselahmedit09/ReadOffice365Mailbox",
+    "sha": "e72b5d9",
+    "sites": 60,
+    "coverage": 92.7,
+    "auth": "legacy-only",
+    "exo": "yes",
+    "ops": [
+     "CreateFolder",
+     "FindFolder",
+     "FindItem",
+     "GetAttachment",
+     "GetItem",
+     "MoveItem"
+    ]
+   },
+   {
+    "repo": "rcarubbi/Carubbi.Mailer",
+    "sha": "c3dfddb",
+    "sites": 74,
+    "coverage": 91.4,
+    "auth": "legacy-only",
+    "exo": "unknown",
+    "ops": [
+     "CreateAttachment",
+     "FindItem",
+     "GetItem(batch)",
+     "SendItem"
+    ]
+   },
+   {
+    "repo": "Seji64/exchange-ews-mcp",
+    "sha": "697f791",
+    "sites": 411,
+    "coverage": 65.8,
+    "auth": "oauth",
+    "exo": "yes",
+    "ops": [
+     "ConvertId",
+     "CreateItem/UpdateItem(calendar)",
+     "ExpandDL",
+     "FindFolder",
+     "FindItem",
+     "FindItem(CalendarView)",
+     "GetFolder",
+     "GetItem",
+     "GetItem(batch)",
+     "GetItem(calendar)",
+     "GetUserAvailability",
+     "GetUserOofSettings",
+     "ResolveNames",
+     "SetUserOofSettings"
+    ]
+   },
+   {
+    "repo": "SenseNet/sn-mailprocessing",
+    "sha": "aa89722",
+    "sites": 47,
+    "coverage": 83.7,
+    "auth": "legacy-only",
+    "exo": "unknown",
+    "ops": [
+     "Autodiscover",
+     "FindItem",
+     "GetAttachment",
+     "GetItem",
+     "Subscribe(Push)",
+     "UpdateItem"
+    ]
+   },
+   {
+    "repo": "stjiub/ewsoauth",
+    "sha": "6e9a167",
+    "sites": 52,
+    "coverage": 68.9,
+    "auth": "oauth",
+    "exo": "yes",
+    "ops": [
+     "CreateFolder",
+     "DeleteFolder",
+     "FindFolder",
+     "GetFolder"
+    ]
+   },
+   {
+    "repo": "sunset-less/ews-scan",
+    "sha": "3e644aa",
+    "sites": 54,
+    "coverage": 66.7,
+    "auth": "legacy-only",
+    "exo": "unknown",
+    "ops": [
+     "FindItem",
+     "GetFolder",
+     "GetItem",
+     "GetStreamingEvents",
+     "Subscribe(Streaming)",
+     "Tasks"
+    ]
+   },
+   {
+    "repo": "VaderConsulting/TimeSpent",
+    "sha": "69a8516",
+    "sites": 0
+   },
+   {
+    "repo": "Warewolf-ESB/Warewolf",
+    "sha": "89e4a8f",
+    "sites": 49,
+    "coverage": 97.6,
+    "auth": "legacy-only",
+    "exo": "yes",
+    "ops": [
+     "Autodiscover",
+     "CreateAttachment",
+     "SendItem"
+    ]
+   }
+  ]
+ },
+ "node_ews_javascript_api": {
+  "repos": 11,
+  "with_sites": 10,
+  "median_coverage": 100.0,
+  "full_100": 6,
+  "op_repos": [
+   [
+    "setup",
+    10
+   ],
+   [
+    "FindItem(CalendarView)",
+    6
+   ],
+   [
+    "FindItem",
+    5
+   ],
+   [
+    "GetItem/GetFolder",
+    4
+   ],
+   [
+    "CreateItem/SendItem",
+    4
+   ],
+   [
+    "CreateItem",
+    4
+   ],
+   [
+    "CreateItem/CreateAttachment",
+    2
+   ],
+   [
+    "UpdateItem",
+    2
+   ],
+   [
+    "DeleteItem",
+    2
+   ],
+   [
+    "transport",
+    2
+   ],
+   [
+    "Autodiscover",
+    1
+   ],
+   [
+    "GetItem/GetAttachment",
+    1
+   ],
+   [
+    "GetItem(batch)",
+    1
+   ],
+   [
+    "GetUserAvailability",
+    1
+   ],
+   [
+    "CreateItem(Reply)",
+    1
+   ],
+   [
+    "CreateItem(Forward)",
+    1
+   ],
+   [
+    "MoveItem",
+    1
+   ],
+   [
+    "FindFolder",
+    1
+   ]
+  ],
+  "gaps_repos": [
+   [
+    "CreateItem[messages-only]",
+    4
+   ],
+   [
+    "UpdateItem[messages-only]",
+    2
+   ],
+   [
+    "DeleteItem[messages-only]",
+    2
+   ],
+   [
+    "GetUserAvailability[not-mapped]",
+    1
+   ],
+   [
+    "CreateItem(Reply)[not-mapped]",
+    1
+   ],
+   [
+    "CreateItem(Forward)[not-mapped]",
+    1
+   ]
+  ],
+  "rows": [
+   {
+    "repo": "anhi/obsidian-msgraph-plugin",
+    "sha": "da48517",
+    "coverage": 100,
+    "ops": [
+     "FindItem(CalendarView)",
+     "GetItem/GetFolder",
+     "setup"
+    ]
+   },
+   {
+    "repo": "darwinz/workmail-mcp-server",
+    "sha": "97c5b01",
+    "coverage": 88.9,
+    "ops": [
+     "CreateItem",
+     "CreateItem/SendItem",
+     "FindItem",
+     "FindItem(CalendarView)",
+     "GetItem/GetFolder",
+     "setup"
+    ]
+   },
+   {
+    "repo": "Fredleig/Burokratka",
+    "sha": "8c622dc",
+    "coverage": 100,
+    "ops": [
+     "CreateItem/SendItem",
+     "setup"
+    ]
+   },
+   {
+    "repo": "kth-biblioteket/smartsigntools",
+    "sha": "1d32886",
+    "coverage": 100,
+    "ops": [
+     "FindItem(CalendarView)",
+     "setup"
+    ]
+   },
+   {
+    "repo": "LIF-D06/TimeManagerMCP",
+    "sha": "0c3377e",
+    "coverage": 75,
+    "ops": [
+     "Autodiscover",
+     "CreateItem",
+     "FindItem",
+     "FindItem(CalendarView)",
+     "GetItem/GetFolder",
+     "setup"
+    ]
+   },
+   {
+    "repo": "noartem/xews",
+    "sha": "4058a27",
+    "coverage": 61.1,
+    "ops": [
+     "CreateItem",
+     "CreateItem/CreateAttachment",
+     "DeleteItem",
+     "FindItem",
+     "GetItem/GetAttachment",
+     "UpdateItem",
+     "setup"
+    ]
+   },
+   {
+    "repo": "NSC-Filehouse/BMS-App",
+    "sha": "40d4a85",
+    "coverage": 100,
+    "ops": [
+     "CreateItem/CreateAttachment",
+     "CreateItem/SendItem",
+     "setup",
+     "transport"
+    ]
+   },
+   {
+    "repo": "Rafael2883Sousa/Node-React",
+    "sha": "a7968d6",
+    "coverage": 100,
+    "ops": [
+     "FindItem",
+     "setup"
+    ]
+   },
+   {
+    "repo": "rengy/exchange-owa-mcp",
+    "sha": "bcec2e0",
+    "coverage": null,
+    "ops": []
+   },
+   {
+    "repo": "RocketChat/Rocket.Chat.Electron",
+    "sha": "9c63926",
+    "coverage": 100,
+    "ops": [
+     "FindItem(CalendarView)",
+     "GetItem(batch)",
+     "setup",
+     "transport"
+    ]
+   },
+   {
+    "repo": "Wootz/outlook-ews-mcp",
+    "sha": "1bdcce6",
+    "coverage": 64,
+    "ops": [
+     "CreateItem",
+     "CreateItem(Forward)",
+     "CreateItem(Reply)",
+     "CreateItem/SendItem",
+     "DeleteItem",
+     "FindFolder",
+     "FindItem",
+     "FindItem(CalendarView)",
+     "GetItem/GetFolder",
+     "GetUserAvailability",
+     "MoveItem",
+     "UpdateItem",
+     "setup"
+    ]
+   }
+  ]
+ },
+ "repos": [
+  {
+   "repo": "731546215/outlook-conversation-viewer",
+   "sha": "f5376e4",
+   "url": "https://github.com/731546215/outlook-conversation-viewer",
+   "language": "node",
+   "flavor": "raw-soap",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "AMEO-USA/AMEO-LotusNotes-Tool",
+   "sha": "275c43f",
+   "url": "https://github.com/AMEO-USA/AMEO-LotusNotes-Tool",
+   "language": "csharp",
+   "flavor": "managed-api",
+   "targets_exo": "yes"
+  },
+  {
+   "repo": "Almooooooo888/Tasktracker",
+   "sha": "c822c1c",
+   "url": "https://github.com/Almooooooo888/Tasktracker",
+   "language": "node",
+   "flavor": "raw-soap",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "Baraka24/simple-EWS-client",
+   "sha": "82095c0",
+   "url": "https://github.com/Baraka24/simple-EWS-client",
+   "language": "php",
+   "flavor": "php-ews",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "David-Barrett-MS/SOAPe",
+   "sha": "2b66dbe",
+   "url": "https://github.com/David-Barrett-MS/SOAPe",
+   "language": "csharp",
+   "flavor": "raw-soap",
+   "targets_exo": "yes"
+  },
+  {
+   "repo": "Dpsley/AlephMeets",
+   "sha": "5609565",
+   "url": "https://github.com/Dpsley/AlephMeets",
+   "language": "node",
+   "flavor": "raw-soap",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "FASTCHIP/ews-thunderbird",
+   "sha": "1718487",
+   "url": "https://github.com/FASTCHIP/ews-thunderbird",
+   "language": "node",
+   "flavor": "raw-soap",
+   "targets_exo": "no"
+  },
+  {
+   "repo": "FashionChen111/Mail-Assistant-Plugin",
+   "sha": "bfa2f3d",
+   "url": "https://github.com/FashionChen111/Mail-Assistant-Plugin",
+   "language": "node",
+   "flavor": "raw-soap",
+   "targets_exo": "no"
+  },
+  {
+   "repo": "Fredleig/Burokratka",
+   "sha": "8c622dc",
+   "url": "https://github.com/Fredleig/Burokratka",
+   "language": "node",
+   "flavor": "ews-javascript-api",
+   "targets_exo": "no"
+  },
+  {
+   "repo": "Kevinwuu/EWS-MailSender",
+   "sha": "05fdcae",
+   "url": "https://github.com/Kevinwuu/EWS-MailSender",
+   "language": "csharp",
+   "flavor": "managed-api",
+   "targets_exo": "no"
+  },
+  {
+   "repo": "LIF-D06/TimeManagerMCP",
+   "sha": "0c3377e",
+   "url": "https://github.com/LIF-D06/TimeManagerMCP",
+   "language": "node",
+   "flavor": "ews-javascript-api",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "Mbaha/dailynews",
+   "sha": "e20726d",
+   "url": "https://github.com/Mbaha/dailynews",
+   "language": "node",
+   "flavor": "raw-soap",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "NSC-Filehouse/BMS-App",
+   "sha": "40d4a85",
+   "url": "https://github.com/NSC-Filehouse/BMS-App",
+   "language": "node",
+   "flavor": "ews-javascript-api",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "PFLcoolme/lingkong-mail",
+   "sha": "3af8630",
+   "url": "https://github.com/PFLcoolme/lingkong-mail",
+   "language": "node",
+   "flavor": "raw-soap",
+   "targets_exo": "yes"
+  },
+  {
+   "repo": "Qigang-Wang/Kalender",
+   "sha": "961c4ef",
+   "url": "https://github.com/Qigang-Wang/Kalender",
+   "language": "node",
+   "flavor": "raw-soap",
+   "targets_exo": "no"
+  },
+  {
+   "repo": "RafaPach/Ews",
+   "sha": "737f10b",
+   "url": "https://github.com/RafaPach/Ews",
+   "language": "csharp",
+   "flavor": "managed-api",
+   "targets_exo": "yes"
+  },
+  {
+   "repo": "Rafael2883Sousa/Node-React",
+   "sha": "a7968d6",
+   "url": "https://github.com/Rafael2883Sousa/Node-React",
+   "language": "node",
+   "flavor": "ews-javascript-api",
+   "targets_exo": "yes"
+  },
+  {
+   "repo": "RocketChat/Rocket.Chat.Electron",
+   "sha": "9c63926",
+   "url": "https://github.com/RocketChat/Rocket.Chat.Electron",
+   "language": "node",
+   "flavor": "ews-javascript-api",
+   "targets_exo": "yes"
+  },
+  {
+   "repo": "Seji64/exchange-ews-mcp",
+   "sha": "697f791",
+   "url": "https://github.com/Seji64/exchange-ews-mcp",
+   "language": "csharp",
+   "flavor": "managed-api",
+   "targets_exo": "yes"
+  },
+  {
+   "repo": "SenseNet/sn-mailprocessing",
+   "sha": "aa89722",
+   "url": "https://github.com/SenseNet/sn-mailprocessing",
+   "language": "csharp",
+   "flavor": "managed-api",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "VaderConsulting/TimeSpent",
+   "sha": "69a8516",
+   "url": "https://github.com/VaderConsulting/TimeSpent",
+   "language": "csharp",
+   "flavor": "managed-api",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "Warewolf-ESB/Warewolf",
+   "sha": "89e4a8f",
+   "url": "https://github.com/Warewolf-ESB/Warewolf",
+   "language": "csharp",
+   "flavor": "managed-api",
+   "targets_exo": "yes"
+  },
+  {
+   "repo": "Wootz/outlook-ews-mcp",
+   "sha": "1bdcce6",
+   "url": "https://github.com/Wootz/outlook-ews-mcp",
+   "language": "node",
+   "flavor": "ews-javascript-api",
+   "targets_exo": "yes"
+  },
+  {
+   "repo": "achi777/posta",
+   "sha": "5a77353",
+   "url": "https://github.com/achi777/posta",
+   "language": "csharp",
+   "flavor": "managed-api",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "alexmohr/outlook-mcp",
+   "sha": "69c2e74",
+   "url": "https://github.com/alexmohr/outlook-mcp",
+   "language": "node",
+   "flavor": "raw-soap",
+   "targets_exo": "yes"
+  },
+  {
+   "repo": "amirsanni/php-ews-wrapper",
+   "sha": "d78f687",
+   "url": "https://github.com/amirsanni/php-ews-wrapper",
+   "language": "php",
+   "flavor": "php-ews",
+   "targets_exo": "yes"
+  },
+  {
+   "repo": "anhi/obsidian-msgraph-plugin",
+   "sha": "da48517",
+   "url": "https://github.com/anhi/obsidian-msgraph-plugin",
+   "language": "node",
+   "flavor": "ews-javascript-api",
+   "targets_exo": "yes"
+  },
+  {
+   "repo": "answami99/Mail-System",
+   "sha": "5753a1e",
+   "url": "https://github.com/answami99/Mail-System",
+   "language": "node",
+   "flavor": "raw-soap",
+   "targets_exo": "no"
+  },
+  {
+   "repo": "ar7ch/thunderbird-exchange-plugin",
+   "sha": "28d95a1",
+   "url": "https://github.com/ar7ch/thunderbird-exchange-plugin",
+   "language": "node",
+   "flavor": "raw-soap",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "avmesquita/avmFusion",
+   "sha": "4de9145",
+   "url": "https://github.com/avmesquita/avmFusion",
+   "language": "csharp",
+   "flavor": "managed-api",
+   "targets_exo": "yes"
+  },
+  {
+   "repo": "bkaankose/Wino-Mail",
+   "sha": "5809a0c",
+   "url": "https://github.com/bkaankose/Wino-Mail",
+   "language": "csharp",
+   "flavor": "managed-api",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "burak-sevinc/laravel-ews-mail-server",
+   "sha": "0fbcaaf",
+   "url": "https://github.com/burak-sevinc/laravel-ews-mail-server",
+   "language": "php",
+   "flavor": "php-ews",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "christopher-schroeder/EWS-Bridge",
+   "sha": "af052da",
+   "url": "https://github.com/christopher-schroeder/EWS-Bridge",
+   "language": "node",
+   "flavor": "raw-soap",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "common-repository/wp-issues-crm",
+   "sha": "20ac850",
+   "url": "https://github.com/common-repository/wp-issues-crm",
+   "language": "php",
+   "flavor": "php-ews",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "darwinz/workmail-mcp-server",
+   "sha": "97c5b01",
+   "url": "https://github.com/darwinz/workmail-mcp-server",
+   "language": "node",
+   "flavor": "ews-javascript-api",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "davecra/easyEWS",
+   "sha": "4ed55c5",
+   "url": "https://github.com/davecra/easyEWS",
+   "language": "node",
+   "flavor": "raw-soap",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "dmitrbrvsk/win-owa-widget",
+   "sha": "ef2e693",
+   "url": "https://github.com/dmitrbrvsk/win-owa-widget",
+   "language": "node",
+   "flavor": "raw-soap",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "dvorizing/EWS",
+   "sha": "108f9e1",
+   "url": "https://github.com/dvorizing/EWS",
+   "language": "csharp",
+   "flavor": "managed-api",
+   "targets_exo": "yes"
+  },
+  {
+   "repo": "elmehdimrh/ovh-exchange-mcp",
+   "sha": "3649222",
+   "url": "https://github.com/elmehdimrh/ovh-exchange-mcp",
+   "language": "node",
+   "flavor": "raw-soap",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "flomuedev/groupware-skill",
+   "sha": "24d1b01",
+   "url": "https://github.com/flomuedev/groupware-skill",
+   "language": "node",
+   "flavor": "raw-soap",
+   "targets_exo": "no"
+  },
+  {
+   "repo": "gscales/EWS-SendItemProxy",
+   "sha": "a3b3aae",
+   "url": "https://github.com/gscales/EWS-SendItemProxy",
+   "language": "csharp",
+   "flavor": "raw-soap",
+   "targets_exo": "yes"
+  },
+  {
+   "repo": "infoaicinformatique/webmail",
+   "sha": "11e2179",
+   "url": "https://github.com/infoaicinformatique/webmail",
+   "language": "php",
+   "flavor": "raw-soap",
+   "targets_exo": "no"
+  },
+  {
+   "repo": "irlandets36/docker-bitrix",
+   "sha": "304d04d",
+   "url": "https://github.com/irlandets36/docker-bitrix",
+   "language": "php",
+   "flavor": "php-ews",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "islixuebo/TBExchange",
+   "sha": "b678f46",
+   "url": "https://github.com/islixuebo/TBExchange",
+   "language": "node",
+   "flavor": "raw-soap",
+   "targets_exo": "no"
+  },
+  {
+   "repo": "issinoho/owatray",
+   "sha": "4d18a21",
+   "url": "https://github.com/issinoho/owatray",
+   "language": "csharp",
+   "flavor": "managed-api",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "jakewatkins/emailAgent",
+   "sha": "6217716",
+   "url": "https://github.com/jakewatkins/emailAgent",
+   "language": "csharp",
+   "flavor": "managed-api",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "jstalinko/xundefined-xpress",
+   "sha": "d6495d8",
+   "url": "https://github.com/jstalinko/xundefined-xpress",
+   "language": "node",
+   "flavor": "raw-soap",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "kazak1155/crm-base",
+   "sha": "977dd52",
+   "url": "https://github.com/kazak1155/crm-base",
+   "language": "php",
+   "flavor": "php-ews",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "ksainc/integration_ews",
+   "sha": "686baf6",
+   "url": "https://github.com/ksainc/integration_ews",
+   "language": "php",
+   "flavor": "raw-soap",
+   "targets_exo": "yes"
+  },
+  {
+   "repo": "kth-biblioteket/smartsigntools",
+   "sha": "1d32886",
+   "url": "https://github.com/kth-biblioteket/smartsigntools",
+   "language": "node",
+   "flavor": "ews-javascript-api",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "lukencode/FluentEmail",
+   "sha": "e1379c4",
+   "url": "https://github.com/lukencode/FluentEmail",
+   "language": "csharp",
+   "flavor": "managed-api",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "marikb/hackathon-exo-xch-ftp",
+   "sha": "f04d438",
+   "url": "https://github.com/marikb/hackathon-exo-xch-ftp",
+   "language": "node",
+   "flavor": "raw-soap",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "michafn/exchange-cal-sync-thunderbird",
+   "sha": "031d5be",
+   "url": "https://github.com/michafn/exchange-cal-sync-thunderbird",
+   "language": "node",
+   "flavor": "raw-soap",
+   "targets_exo": "yes"
+  },
+  {
+   "repo": "microsoft/MHA",
+   "sha": "22efa63",
+   "url": "https://github.com/microsoft/MHA",
+   "language": "node",
+   "flavor": "raw-soap",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "microsoft/mail2bug",
+   "sha": "4fa5138",
+   "url": "https://github.com/microsoft/mail2bug",
+   "language": "csharp",
+   "flavor": "managed-api",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "mohamedibrahim4/Microsoft-Exchange-Server",
+   "sha": "88605cb",
+   "url": "https://github.com/mohamedibrahim4/Microsoft-Exchange-Server",
+   "language": "csharp",
+   "flavor": "managed-api",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "nextrazor/lsm-comms",
+   "sha": "fe06eb1",
+   "url": "https://github.com/nextrazor/lsm-comms",
+   "language": "node",
+   "flavor": "raw-soap",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "noartem/xews",
+   "sha": "4058a27",
+   "url": "https://github.com/noartem/xews",
+   "language": "node",
+   "flavor": "ews-javascript-api",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "nosratifarhad/EmailAI",
+   "sha": "84fa562",
+   "url": "https://github.com/nosratifarhad/EmailAI",
+   "language": "csharp",
+   "flavor": "managed-api",
+   "targets_exo": "no"
+  },
+  {
+   "repo": "onblog/dsh-exchange-mail",
+   "sha": "fc62b35",
+   "url": "https://github.com/onblog/dsh-exchange-mail",
+   "language": "node",
+   "flavor": "raw-soap",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "paket17/MailNotify",
+   "sha": "1544fc0",
+   "url": "https://github.com/paket17/MailNotify",
+   "language": "csharp",
+   "flavor": "managed-api",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "parula-app/parula",
+   "sha": "2684d30",
+   "url": "https://github.com/parula-app/parula",
+   "language": "node",
+   "flavor": "raw-soap",
+   "targets_exo": "yes"
+  },
+  {
+   "repo": "paulobmcosta-creator/Olhos-do-Campus",
+   "sha": "bf6857e",
+   "url": "https://github.com/paulobmcosta-creator/Olhos-do-Campus",
+   "language": "node",
+   "flavor": "raw-soap",
+   "targets_exo": "no"
+  },
+  {
+   "repo": "pedrood/Mailitzr2",
+   "sha": "e9da3b9",
+   "url": "https://github.com/pedrood/Mailitzr2",
+   "language": "csharp",
+   "flavor": "managed-api",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "pythc/anymail-connect",
+   "sha": "e25557e",
+   "url": "https://github.com/pythc/anymail-connect",
+   "language": "node",
+   "flavor": "raw-soap",
+   "targets_exo": "no"
+  },
+  {
+   "repo": "raselahmedit09/ReadOffice365Mailbox",
+   "sha": "e72b5d9",
+   "url": "https://github.com/raselahmedit09/ReadOffice365Mailbox",
+   "language": "csharp",
+   "flavor": "managed-api",
+   "targets_exo": "yes"
+  },
+  {
+   "repo": "rcarubbi/Carubbi.Mailer",
+   "sha": "c3dfddb",
+   "url": "https://github.com/rcarubbi/Carubbi.Mailer",
+   "language": "csharp",
+   "flavor": "managed-api",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "rengy/exchange-owa-mcp",
+   "sha": "bcec2e0",
+   "url": "https://github.com/rengy/exchange-owa-mcp",
+   "language": "node",
+   "flavor": "ews-javascript-api",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "sanoj-m/M365-Sphere",
+   "sha": "3ef224b",
+   "url": "https://github.com/sanoj-m/M365-Sphere",
+   "language": "node",
+   "flavor": "raw-soap",
+   "targets_exo": "yes"
+  },
+  {
+   "repo": "seborbie/halo-outlook-addin",
+   "sha": "afc2bcd",
+   "url": "https://github.com/seborbie/halo-outlook-addin",
+   "language": "node",
+   "flavor": "raw-soap",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "simialbi/yii2-ews",
+   "sha": "94ffaea",
+   "url": "https://github.com/simialbi/yii2-ews",
+   "language": "php",
+   "flavor": "php-ews",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "simpleunion-space/AI-connectors",
+   "sha": "940abd2",
+   "url": "https://github.com/simpleunion-space/AI-connectors",
+   "language": "csharp",
+   "flavor": "raw-soap",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "sisobe2024/KrbRelay-mssql",
+   "sha": "84bc9b3",
+   "url": "https://github.com/sisobe2024/KrbRelay-mssql",
+   "language": "csharp",
+   "flavor": "raw-soap",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "smhguest/outlook-inbox-analyzer",
+   "sha": "80f227d",
+   "url": "https://github.com/smhguest/outlook-inbox-analyzer",
+   "language": "node",
+   "flavor": "raw-soap",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "stjiub/ewsoauth",
+   "sha": "6e9a167",
+   "url": "https://github.com/stjiub/ewsoauth",
+   "language": "csharp",
+   "flavor": "managed-api",
+   "targets_exo": "yes"
+  },
+  {
+   "repo": "sunset-less/ews-scan",
+   "sha": "3e644aa",
+   "url": "https://github.com/sunset-less/ews-scan",
+   "language": "csharp",
+   "flavor": "managed-api",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "synaric-y/mrbs-server",
+   "sha": "42c24bc",
+   "url": "https://github.com/synaric-y/mrbs-server",
+   "language": "php",
+   "flavor": "php-ews",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "the-metafactory/cortex-desk-adapters",
+   "sha": "e257541",
+   "url": "https://github.com/the-metafactory/cortex-desk-adapters",
+   "language": "node",
+   "flavor": "raw-soap",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "themuddfamily/aerio",
+   "sha": "bcc8d14",
+   "url": "https://github.com/themuddfamily/aerio",
+   "language": "node",
+   "flavor": "raw-soap",
+   "targets_exo": "no"
+  },
+  {
+   "repo": "vielhuber/ewshelper",
+   "sha": "570f94d",
+   "url": "https://github.com/vielhuber/ewshelper",
+   "language": "php",
+   "flavor": "php-ews",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "williamWilliam10/montdoc",
+   "sha": "0f258ec",
+   "url": "https://github.com/williamWilliam10/montdoc",
+   "language": "php",
+   "flavor": "php-ews",
+   "targets_exo": "unknown"
+  },
+  {
+   "repo": "woehrl/thunderbird-eas",
+   "sha": "173c010",
+   "url": "https://github.com/woehrl/thunderbird-eas",
+   "language": "node",
+   "flavor": "raw-soap",
+   "targets_exo": "unknown"
+  }
+ ]
+}

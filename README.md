@@ -140,6 +140,30 @@ The app registration needs Graph permissions, not EWS ones. A daemon that reads,
 - **Attachment ids** handed out by the Node transport are opaque and only valid for it. `GetAttachment` needs
   the parent message id on Graph, and EWS doesn't send one.
 
+## What public EWS code actually looks like
+
+I wanted to know which EWS calls real projects make before deciding what to build, so I collected public
+GitHub repos that call EWS and were pushed in 2026, labelled them, and split them into a dev half (used to pick
+features) and a held-out half that was measured once, after the analysis script was fixed. The held-out half
+is 82 repos plus 16 control repos that don't use EWS. Per-repo results with commit hashes are in
+[`census/heldout.json`](census/heldout.json).
+
+- **Only 27 of 82 (33%) authenticate with OAuth.** 39 (48%) only use Basic, NTLM or default Windows credentials,
+  and 16 build credentials somewhere the scan can't see. Exchange Online stopped accepting Basic auth for EWS
+  in October 2022, so a lot of this code talks to on-prem Exchange, which the April 2027 date doesn't touch.
+  For ews-javascript-api it's 2 OAuth repos out of 11.
+- **C# (EWS Managed API, 23 repos):** ews-doctor finds call sites in 22. Median coverage by EwsGraph.Compat is
+  84% of non-setup sites, 5 repos are at 100%. Most used: FindItem (13 repos), GetItem (12), GetFolder and
+  FindFolder (9 each). Most common gaps: `Folder.Save`, MIME content, `ResolveName`, extended properties and
+  appointment writes.
+- **Node (ews-javascript-api, 11 repos):** 10 have call sites, median coverage 100%, 6 at 100%. CalendarView
+  is the most common call (6 repos). The gaps are calendar writes (4 repos) and one each for reply, forward
+  and availability.
+- **Most Node EWS code doesn't use the library.** 32 of the 43 Node repos build the SOAP by hand.
+- **Control:** 0 of the 16 non-EWS repos produced a call site.
+
+The auth split comes from a regex scan of the source, not from running anything, so read it as a rough share.
+
 ## Not covered yet
 
 Creating, updating or deleting appointments, `CreateReply`/`Forward`, streaming/pull/push notifications (Graph
